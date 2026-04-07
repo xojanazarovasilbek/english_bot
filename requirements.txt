@@ -1,0 +1,7 @@
+aiogram
+python-dotenv
+aiohttpcd 
+googletrans==3.1.0a0
+gTTS
+pytesseract
+Pillow
